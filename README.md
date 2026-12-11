@@ -1,44 +1,49 @@
-# 🛡️ Hi, I'm Adefela Shittu
+# Hi, I'm Adefela Shittu 👋
 
-🚀 Cybersecurity Analyst | 🕵️ Ethical Hacking Enthusiast | 💻 Tech-Driven Problem Solver
+**Co-founder & CTO at Yarnin · Project Head at Celebration Society · Head of Design & IT at Ini Oluwa**
 
-I'm deeply passionate about **cybersecurity**, **ethical hacking**, and protecting digital assets in an increasingly connected world. As I build my career in cybersecurity, I'm learning hands-on tools, capturing flags, breaking things (ethically!), and staying updated with the latest exploits, frameworks, and defensive strategies.
+📍 Lagos, Nigeria
 
----
-
-## 👨‍💻 What I'm Focused On
-- 🔐 Learning cybersecurity fundamentals, penetration testing, and threat analysis
-- 🧠 Practicing on platforms like **TryHackMe**, **Hack The Box**, and **OverTheWire**
-- 📚 Studying for **CompTIA Security+**, **CEH**, and industry certifications
-- 🛠 Building small tools/scripts to automate reconnaissance, scanning, and monitoring
+Early-career tech professional with a **BSc in Cybersecurity**. I designed and built **Yarnin**, a live voice-consent platform, as its sole engineer, and I lead technology for two other businesses. I keep sharpening my skills in a home lab and hands-on courses, and I'm open to roles across tech — **security, software or IT**.
 
 ---
 
-## 🛠️ Tools & Tech I Use
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
-![Nmap](https://img.shields.io/badge/Nmap-004475?style=for-the-badge&logo=nmap&logoColor=white)
+## 🏗️ What I'm building
 
-(Also familiar with: Java, C, and basic scripting)
-
+- **Yarnin** *(Co-founder & CTO)* — a bilingual marketplace where people register their voices, set their terms and get paid per licence. I built the trust layer end-to-end: audio watermarking, edit-resistant voice fingerprinting, signed consent records, a public verification log and identity checks, plus **Rights-Check**, which lets AI companies confirm consent before cloning a voice.
+- **Celebration Cooperative Society** *(Project Head)* — a web platform and mobile app where members make weekly contributions, upload receipts, track balances and apply for loans, with governance rules built in (e.g. no officer approving their own payout).
+- **Ini Oluwa** *(Head of Design & IT)* — all design and technology for a fine artist selling worldwide from Nigeria: built the site and the shop, with self-checkout, domains, DNS and deployment.
 
 ---
 
-## 🧭 2025 Goals
-- 🧾 Earn **CompTIA Security+** certification
-- 🛠 Build & publish 5+ ethical hacking tools/scripts
-- 📝 Contribute to open-source security projects
-- 🧩 Participate in at least 10 CTF competitions
-- 🧑‍💻 Land a **cybersecurity analyst internship or role**
+## 🔐 Featured security projects
+
+- **[Recon Scan](https://github.com/Adefela69/Recon-Scan)** — a Python/Nmap reconnaissance tool: parallel port scanning, banner- and Nmap-based service detection, subdomain discovery from certificate logs, and Markdown/JSON reports.
+- **[Malware Simulation Project](https://github.com/Adefela69/Malware-Simulation-Project)** — safe, self-contained Python simulations of four malware behaviours (adware, ransomware, spyware, trojan), each documented with *what a defender sees* and how to detect it.
+- **CyberLab** — an isolated home network (VirtualBox, Kali, Windows) for practising scans, Wireshark traffic analysis and testing my own tools.
 
 ---
 
-## 📫 Let’s Connect
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adefela-shittu/)
-[![Email](https://img.shields.io/badge/-Email-black?style=for-the-badge&logo=gmail)](mailto:adefela.shittu@gmail.com)
+## 🛠️ Skills
 
+**Security** · Nmap · Wireshark · Kali Linux · reconnaissance · audio watermarking & fingerprinting · identity verification · audit logging
+
+**Engineering** · Full-stack web development · Python · JavaScript · HTML · CSS · MySQL · Java · C
+
+**Platforms & leadership** · Linux · Windows · Git & GitHub · Vercel · Netlify · DNS · technical decisions · client communication · documentation
 
 ---
 
-> “The quieter you become, the more you are able to hear.” – Kali Linux Motto
+## 🎓 Education & certifications
+
+**BSc Cybersecurity** — APG Shimla University, India (2021–2025)
+
+Information Security (The Open University) · Cybersecurity Job Simulation (Telstra via Forage) · Dark Web, Anonymity & Cryptocurrency (EC-Council) · Cloud & Data Science 101 (IBM) · Python Fundamentals & Python for ML (Great Learning) · Linux for Beginners (BitDegree)
+
+---
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adefela-shittu/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://adefela-portfolio.netlify.app)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adefela.shittu@gmail.com)
