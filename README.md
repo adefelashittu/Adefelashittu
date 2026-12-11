@@ -18,8 +18,8 @@ Early-career tech professional with a **BSc in Cybersecurity**. I designed and b
 
 ## 🔐 Featured security projects
 
-- **[Recon Scan](https://github.com/Adefela69/Recon-Scan)** — a Python/Nmap reconnaissance tool: parallel port scanning, banner- and Nmap-based service detection, subdomain discovery from certificate logs, and Markdown/JSON reports.
-- **[Malware Simulation Project](https://github.com/Adefela69/Malware-Simulation-Project)** — safe, self-contained Python simulations of four malware behaviours (adware, ransomware, spyware, trojan), each documented with *what a defender sees* and how to detect it.
+- **[Recon Scan](https://github.com/adefelashittu/Recon-Scan)** — a Python/Nmap reconnaissance tool: parallel port scanning, banner- and Nmap-based service detection, subdomain discovery from certificate logs, and Markdown/JSON reports.
+- **[Malware Simulation Project](https://github.com/adefelashittu/Malware-Simulation-Project)** — safe, self-contained Python simulations of four malware behaviours (adware, ransomware, spyware, trojan), each documented with *what a defender sees* and how to detect it.
 - **CyberLab** — an isolated home network (VirtualBox, Kali, Windows) for practising scans, Wireshark traffic analysis and testing my own tools.
 
 ---
