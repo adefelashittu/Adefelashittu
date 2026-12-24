@@ -16,11 +16,13 @@ Early-career tech professional with a **BSc in Cybersecurity**. I designed and b
 
 ---
 
-## 🔐 Featured security projects
+## 🔐 Featured projects
 
 - **[Recon Scan](https://github.com/adefelashittu/Recon-Scan)** — a Python/Nmap reconnaissance tool: parallel port scanning, banner- and Nmap-based service detection, subdomain discovery from certificate logs, and Markdown/JSON reports.
 - **[Malware Simulation Project](https://github.com/adefelashittu/Malware-Simulation-Project)** — safe, self-contained Python simulations of four malware behaviours (adware, ransomware, spyware, trojan), each documented with *what a defender sees* and how to detect it.
 - **CyberLab** — an isolated home network (VirtualBox, Kali, Windows) for practising scans, Wireshark traffic analysis and testing my own tools.
+- **[Tic Tac Toe](https://github.com/adefelashittu/Tic-Tac-Toe)** — a Python/Tkinter desktop game with a computer opponent, live scores and unit-tested game logic.
+- **[Portfolio Website](https://github.com/adefelashittu/Portfolio-Website)** — the source of my portfolio: a static site built with plain Node, no dependencies, with a strict content security policy.
 
 ---
 
