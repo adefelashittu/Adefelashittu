@@ -4,7 +4,7 @@
 
 📍 Lagos, Nigeria
 
-Early-career tech professional with a **BSc in Cybersecurity**. I designed and built **Yarnin**, a live voice-consent platform, as its sole engineer, and I lead technology for two other businesses. I keep sharpening my skills in a home lab and hands-on courses, and I'm open to roles across tech — **security, software or IT**.
+Early-career tech professional with a **BSc in Cybersecurity**. I designed and built **Yarnin**, a live voice-consent platform, as its sole engineer, and I lead technology for two other businesses. I keep sharpening my skills in a home lab and hands-on courses, and I'm looking for a **security analyst** role first, with application security, software and IT also of interest.
 
 ---
 
@@ -18,6 +18,8 @@ Early-career tech professional with a **BSc in Cybersecurity**. I designed and b
 
 ## 🔐 Featured projects
 
+- **[SOC Detection Lab](https://github.com/adefelashittu/SOC-Detection-Lab)** — detection rules for Windows and SSH attacks, mapped to MITRE ATT&CK and scored on recordings of attack techniques they had never seen, with written investigations.
+- **[Phishing Email Analyser](https://github.com/adefelashittu/Phishing-Email-Analyser)** — takes a suspicious email apart, explains each warning sign and writes a ticket-ready report, with false alarms measured on 1,400 genuine emails.
 - **[Recon Scan](https://github.com/adefelashittu/Recon-Scan)** — a Python/Nmap reconnaissance tool: parallel port scanning, banner- and Nmap-based service detection, subdomain discovery from certificate logs, and Markdown/JSON reports.
 - **[Malware Simulation Project](https://github.com/adefelashittu/Malware-Simulation-Project)** — safe, self-contained Python simulations of four malware behaviours (adware, ransomware, spyware, trojan), each documented with *what a defender sees* and how to detect it.
 - **CyberLab** — an isolated home network (VirtualBox, Kali, Windows) for practising scans, Wireshark traffic analysis and testing my own tools.
