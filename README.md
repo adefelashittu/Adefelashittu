@@ -10,7 +10,7 @@ Early-career tech professional with a **BSc in Cybersecurity**. I designed and b
 
 ## 🏗️ What I'm building
 
-- **Yarnin** *(Co-founder & CTO)* — a bilingual marketplace where people register their voices, set their terms and get paid per licence. I built the trust layer end-to-end: audio watermarking, edit-resistant voice fingerprinting, signed consent records, a public verification log and identity checks, plus **Rights-Check**, which lets AI companies confirm consent before cloning a voice.
+- **Yarnin** *(Co-founder & CTO)* — Canada's public record for voice consent. People prove a voice is theirs, then license it on their terms or seal it. I built the platform end to end: identity checks, signed consent records and licences, a tamper-evident public log, public verification, and **Rights-Check**, an API companies can use to check what a voice's owner allows before cloning it. I also built the audio watermarking and fingerprinting for the audio Yarnin made until December 2026.
 - **Celebration Cooperative Society** *(Project Head)* — a web platform and mobile app where members make weekly contributions, upload receipts, track balances and apply for loans, with governance rules built in (e.g. no officer approving their own payout).
 - **Ini Oluwa** *(Head of Design & IT)* — all design and technology for a fine artist selling worldwide from Nigeria: built the site and the shop, with self-checkout, domains, DNS and deployment.
 
