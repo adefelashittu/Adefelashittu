@@ -4,7 +4,7 @@
 
 📍 Lagos, Nigeria
 
-Early-career tech professional with a **BSc in Cybersecurity**. I designed and built **Yarnin**, a live voice-consent platform, as its sole engineer, and I lead technology for two other businesses. I keep sharpening my skills in a home lab and hands-on courses, and I'm looking for a **security analyst** role first, with application security, software and IT also of interest.
+Early-career tech professional with a **BSc in Cybersecurity**. I designed and built **Yarnin**, a live voice-consent platform, as its sole engineer, and I lead technology for two other businesses. I keep sharpening my skills in a home lab and hands-on courses, and I'm open to **all tech and IT roles**: software, IT support, infrastructure, cloud and security.
 
 ---
 
